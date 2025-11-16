@@ -1,0 +1,4 @@
+# Netlify SPA 라우팅 리다이렉트
+# 모든 경로를 index.html로 리다이렉트 (404 방지)
+/*    /index.html   200
+
